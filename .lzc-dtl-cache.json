@@ -1,0 +1,34 @@
+{
+  "name": "MagicMirror",
+  "package": "xyz.mxue.magicmirror",
+  "description": "MagicMirror²是一个开源模块化智能镜子平台。MagicMirror² 拥有越来越多的可安装模块，可让您将走廊或浴室镜子转变为您的个人助理。",
+  "homepage": "https://github.com/MagicMirrorOrg/MagicMirror",
+  "author": "MagicMirrorOrg",
+  "app_features": [],
+  "subdomain": "magicmirror",
+  "version": "0.0.1",
+  "iconPath": "lzc-app-icon.png",
+  "composePath": "docker-compose.yml",
+  "unsupported_platforms": [],
+  "lastRouteType": "from_compose",
+  "port_mappings": {
+    "magicmirror_8080_8080": {
+      "use": true,
+      "type": "http",
+      "path": "/",
+      "targetPath": "/"
+    }
+  },
+  "image_karsten13_magicmirror_v2.30.0": {
+    "originalImage": "karsten13/magicmirror:v2.30.0",
+    "pushTarget": "lazycat",
+    "newImageName": "registry.lazycat.cloud/mxuexxmy/karsten13/magicmirror:6bb3ee880319c697",
+    "timestamp": "2025-03-09T10:01:08.714Z"
+  },
+  "magicmirror_volume_/opt/magic_mirror/config_action": "emptyDir",
+  "magicmirror_volume_/opt/magic_mirror/config_location": "app_data",
+  "magicmirror_volume_/opt/magic_mirror/modules_action": "emptyDir",
+  "magicmirror_volume_/opt/magic_mirror/modules_location": "app_data",
+  "magicmirror_volume_/opt/magic_mirror/css_action": "emptyDir",
+  "magicmirror_volume_/opt/magic_mirror/css_location": "app_data"
+}

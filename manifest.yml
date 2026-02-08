@@ -1,0 +1,23 @@
+lzc-sdk-version: "0.1"
+name: MagicMirror
+package: xyz.mxue.magicmirror
+version: 0.0.1
+description: MagicMirror²是一个开源模块化智能镜子平台。MagicMirror² 拥有越来越多的可安装模块，可让您将走廊或浴室镜子转变为您的个人助理。
+homepage: https://github.com/MagicMirrorOrg/MagicMirror
+author: MagicMirrorOrg
+application:
+  subdomain: magicmirror
+  background_task: false
+  multi_instance: false
+  gpu_accel: false
+  kvm_accel: false
+  usb_accel: false
+  routes:
+    - /=http://magicmirror.xyz.mxue.magicmirror.lzcapp:8080/
+services:
+  magicmirror:
+    image: registry.lazycat.cloud/mxuexxmy/karsten13/magicmirror:6bb3ee880319c697
+    binds:
+      - /lzcapp/var/config:/opt/magic_mirror/config
+      - /lzcapp/var/modules:/opt/magic_mirror/modules
+      - /lzcapp/var/css:/opt/magic_mirror/css
